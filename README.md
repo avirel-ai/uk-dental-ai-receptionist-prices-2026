@@ -29,7 +29,7 @@ What an AI receptionist costs a UK dental practice: the entry price that 21 AI r
 Entry price = the cheapest plan a single-location practice can buy, as written by the vendor. No prices were converted or estimated. Vendors that do not publish a price are listed as "On request". This is a UK dental slice of the wider study of 395 AI receptionist vendors: https://avirel.ai/guides/ai-receptionist-prices-2026 (DOI 10.5281/zenodo.25453946).
 
 ## Licence and citation
-CC BY 4.0. Please cite: *Avirel (2026), "UK Dental Practice AI Receptionist Prices 2026"*, https://github.com/avirel-ai/uk-dental-ai-receptionist-prices-2026
+CC BY 4.0. Please cite: *Avirel (2026), "UK Dental Practice AI Receptionist Prices 2026"*, https://github.com/avirel-ai/uk-dental-ai-receptionist-prices-2026. DOI: [10.5281/zenodo.25573685](https://doi.org/10.5281/zenodo.25573685)
 
 Disclosure: compiled by Avirel, which makes an AI receptionist. Avirel is excluded from the numbers. Vendors: if a price is wrong, open an issue and we will correct it.
 
